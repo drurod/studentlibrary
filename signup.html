@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - LIVRES</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <div class="logo">
+                <i class="fas fa-user-plus"></i>
+                <h1>Create Account</h1>
+                <p>Join our community today</p>
+            </div>
+            
+            <form class="auth-form" id="signupForm">
+                <div class="name-group">
+                    <div class="input-group half">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="First Name" required>
+                    </div>
+                    
+                    <div class="input-group half">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Last Name" required>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" id="signupPassword" required>
+                    <button type="button" class="show-password" id="showSignupPassword">
+                    
+                    </button>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Confirm Password" required>
+                </div>
+                
+                <div class="terms">
+                    <label class="checkbox">
+                        <input type="checkbox" required>
+                        <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></span>
+                    </label>
+                </div>
+                
+                <button type="submit" class="submit-btn">Create Account</button>
+                
+                <div class="divider">
+                    <span>Or sign up with</span>
+                </div>
+                
+                <div class="social-login">
+                    <button type="button" class="social-btn google">
+                        <i class="fab fa-google"></i> Google
+                    </button>
+            
+                </div>
+                
+                <p class="switch-link">
+                    Already have an account? <a href="login.html">Log in here.</a>
+                </p>
+            </form>
+        </div>
+        
+        <div class="illustration">
+            <div class="gradient-ball ball-1"></div>
+            <div class="gradient-ball ball-2"></div>
+            <div class="gradient-ball ball-3"></div>
+            <div class="logo-animated-container"> <div class="logo-animated"> <div class="book"> <div class="pages"></div> 
+        </div> </div> <div class="logo-animated-text">LIVRES</div> </div> <style> .logo-animated { width: 120px; height: 120px; position:
+             relative; margin: 0 auto 30px; } .logo-animated .book { width: 100%; height: 100%; background: linear-gradient(135deg, #FFD700 
+             0%, #FFA500 100%); border-radius: 12px 18px 18px 12px; animation: float 3s ease-in-out infinite; } .logo-animated .pages { position: 
+             absolute; left: 15px; top: 12px; right: 12px; bottom: 12px; background: white; border-radius: 6px; animation: pages 3s 
+             ease-in-out infinite; } .logo-animated-text { font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, #FFA500,
+              #FFD700); -webkit-background-clip: text; -webkit-text-fill-color: transparent; animation: glow 2s ease-in-out infinite alternate; 
+              } @keyframes float { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-20px) rotate(2deg); } 
+              } @keyframes pages { 0%, 100% { box-shadow: 1px 0 0 #FFEAA7, 3px 0 0 white, 5px 0 0 #FFEAA7; } 50% { box-shadow: 5px 0 0 
+              #FFEAA7, 8px 0 0 white, 11px 0 0 #FFEAA7; } } @keyframes glow { from { text-shadow: 0 0 10px rgba(255, 215, 0, 0.5); } to 
+              { text-shadow: 0 0 20px rgba(255, 215, 0, 0.8); } } </style>
+    </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
